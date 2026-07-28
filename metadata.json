@@ -1,0 +1,6 @@
+{
+  "name": "迷宫游戏",
+  "description": "一个功能丰富、支持多种模式、多重主题和自动寻路的3D/2D感迷宫游戏应用",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
